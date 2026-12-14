@@ -3,7 +3,7 @@
 
 package:
   name: r-ggtime
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cab7877700f0f0a08d0eb9a5fff57d28ec8ca32cfb34e3c83e29b7f100320f70
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
